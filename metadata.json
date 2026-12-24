@@ -1,0 +1,8 @@
+{
+  "name": "Remix Pulse Estimator Benchmarker",
+  "description": "Compare FFT, peak counting, and Ramanujan algorithms on synthetic pulse data to analyze mean absolute error performance.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
